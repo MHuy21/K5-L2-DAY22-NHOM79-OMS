@@ -32,6 +32,19 @@ Mở ảnh của từng dòng trong CVAT, quyết định bên nào đúng, rồ
 - Box ghép theo IoU từ 0,50 trở lên. Hai box lệch quá xa sẽ hiện thành một thiếu và một thừa.
 - Skeleton ghép theo `seat`. Gán khác seat sẽ hiện thành một thiếu và một thừa.
 
+## merge_exports — gộp export từ hai máy
+
+Mỗi thành viên gán phần ảnh của mình trong CVAT riêng, export **CVAT for images 1.1**, rồi gộp:
+
+```text
+python -m src.merge_exports --out exports/before/oms.xml work/parts/before/oms_A.xml work/parts/before/oms_B.xml
+python -m src.merge_exports --out exports/before/pose.xml work/parts/before/pose_A.xml work/parts/before/pose_B.xml
+```
+
+- `oms.xml` phải đủ 20 ảnh bài làm và không có skeleton; `pose.xml` phải đủ 8 ảnh pose và không có box.
+- Báo lỗi nếu thiếu ảnh, trùng ảnh giữa hai phần hoặc kích thước ảnh lệch manifest.
+- Nhãn được chép nguyên, đánh lại `id` ảnh theo thứ tự tên, bỏ khối `<meta>`.
+
 ## verify_two_members — kiểm bài nộp cho nhóm 2 người
 
 ```text
