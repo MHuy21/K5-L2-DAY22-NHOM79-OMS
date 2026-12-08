@@ -1,0 +1,11 @@
+image,issue,status,reason,reviewer
+d22_wb03.jpg,"Hai skeleton cùng seat S3, trong khi box người là S3 và S5",open,"Đối chiếu pose với box OMS; cần mở ảnh xác nhận skeleton bên phải là S5",Duong Manh Huy
+d22_wb01.jpg,"Skeleton S3 ngoài scope (thiếu điểm đầu hoặc dưới 6 điểm visible)",open,"Checker tính OUT_OF_SCOPE; cần mở ảnh kiểm trạng thái từng điểm",Duong Manh Huy
+d22_wb13.jpg,"Box trẻ chưa bật can_review",open,"R_CHILD_REVIEW_FLAG; bản gán độc lập có bật",Duong Manh Huy
+d22_wb15.jpg,"Box trẻ chưa bật can_review",open,"R_CHILD_REVIEW_FLAG; bản gán độc lập có bật",Duong Manh Huy
+d22_wb17.jpg,"Box trẻ chưa bật can_review",open,"R_CHILD_REVIEW_FLAG; bản gán độc lập có bật",Duong Manh Huy
+d22_wb18.jpg,"Box trẻ chưa bật can_review",open,"R_CHILD_REVIEW_FLAG",Duong Manh Huy
+d22_wb20.jpg,"Box trẻ chưa bật can_review",open,"R_CHILD_REVIEW_FLAG",Duong Manh Huy
+d22_wb13.jpg,"Belt của trẻ S3 lệch giữa hai lượt: not_fastened và unknown",open,"Quy ước nhóm: chỉ thấy đai ghế trẻ thì unknown; cần mở ảnh",Duong Manh Huy
+d22_wb13.jpg,"Box người S3 lệch giữa hai lượt, IoU 0.83 dưới ngưỡng 0.85",open,"Cần mở ảnh xem bên nào ôm sát phần nhìn thấy hơn",Duong Manh Huy
+d22_wb15.jpg,"Box người S5 lệch giữa hai lượt, IoU 0.84 dưới ngưỡng 0.85",open,"Cần mở ảnh xem bên nào ôm sát phần nhìn thấy hơn",Duong Manh Huy
