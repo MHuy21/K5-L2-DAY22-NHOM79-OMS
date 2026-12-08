@@ -2,17 +2,17 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm
-- Level và ca
-- Mã gói đề
-- URL fork
+- Tên nhóm: NHOM79
+- Level và ca: L2, ca chiều
+- Mã gói đề: class-b
+- URL fork: https://github.com/MHuy21/K5-L2-DAY22-NHOM79-OMS
 
 ## Thành viên
 
 | STT | Họ tên | MSSV | Vai trò và phần việc |
 |---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | Dương Mạnh Huy | 2A202603301 | Trưởng nhóm. OMS w01–w10; pose w08, w09, w13, w20; OMS độc lập w11, w13, w15, w17; review OMS w11–w20 và pose w01, w03, w04, w05; phiếu QC, báo cáo nhóm, công cụ bonus |
+| 2 | Phạm Minh Quân | 2A202603307 | OMS w11–w20; pose w01, w03, w04, w05; OMS độc lập w08; pose độc lập w08, w13, w20; review OMS w01–w10 và pose w08, w09, w13, w20; review log |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
