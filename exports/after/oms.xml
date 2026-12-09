@@ -117,7 +117,7 @@
     <box label="person" source="manual" occluded="0" xtl="173.02" ytl="377.15" xbr="342.21" ybr="606.87" z_order="0">
       <attribute name="seat">S3</attribute>
       <attribute name="age">child</attribute>
-      <attribute name="belt">not_fastened</attribute>
+      <attribute name="belt">unknown</attribute>
       <attribute name="can_review">true</attribute>
     </box>
   </image>
