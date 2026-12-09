@@ -3,7 +3,7 @@ item,question,answer,evidence,reviewer
 2,Mọi child_seat kể cả ghế trống đã có box?,Yes,7 box child_seat: w04 S3 92258c17549c4aac-b1; w08 S3 845c2db7baf30990-b1; w13 S3 b3c031e8f6ed0651-b2; w15 S5 1d68e48fb28ae4c4-b3; w17 S3 6ff1d6acf6ed5832-b1; w18 S3 7056a4b8651142f5-b2; w20 S5 899305b791615060-b2. w08 bổ sung sau review,Dương Mạnh Huy
 3,Seat đúng seat map và trùng ghế có lý do?,Yes,"Chỉ dùng seat S3, S5 (không có S1/S2); không ảnh nào có hai person cùng seat; w03 skeleton thứ hai sửa S3 thành S5 sau review",Dương Mạnh Huy
 4,Age có căn cứ và ca nghi trẻ đã can_review?,Yes,7 box child đều bật can_review: w04 S3 92258c17549c4aac-b2; w08 S3 845c2db7baf30990-b3; w13 S3 b3c031e8f6ed0651-b3; w15 S5 1d68e48fb28ae4c4-b2; w17 S3 6ff1d6acf6ed5832-b2; w18 S5 7056a4b8651142f5-b1; w20 S5 899305b791615060-b1. w08 S3 sửa adult thành child sau review,Dương Mạnh Huy
-5,Belt khớp bằng chứng nhìn thấy?,Yes,20/20 box person là not_fastened; w13 S3 hai lượt gán bất đồng (not_fastened / unknown),Dương Mạnh Huy
+5,Belt khớp bằng chứng nhìn thấy?,Yes,19/20 box person là not_fastened; 1 box unknown: w13 S3 b3c031e8f6ed0651-b3 chỉ thấy đai ghế trẻ (hai lượt gán bất đồng và đã chốt unknown),Dương Mạnh Huy
 6,Item đủ cỡ và không phải bộ phận xe?,Yes,5 box item: w10 S3 7e53676007ce5f70-b1; w12 S5 801fe140ddf0bf3d-b1; w13 S5 b3c031e8f6ed0651-b1; w16 S3 94d19fd3b2438a36-b1; w19 S3 f8fdc113c81e915b-b2,Dương Mạnh Huy
 7,Box ôm phần nhìn thấy và occluded đúng?,Yes,"0/32 box bật occluded; w13 S3 và w15 S5 hai lượt gán lệch IoU (0,83 và 0,84)",Dương Mạnh Huy
 8,Đã lưu và export XML đủ thuộc tính?,yes,"exports/after/oms.xml và pose.xml (CVAT for images 1.1): 20 ảnh, 32 box, 10 skeleton; checker 0 ERROR",Dương Mạnh Huy
