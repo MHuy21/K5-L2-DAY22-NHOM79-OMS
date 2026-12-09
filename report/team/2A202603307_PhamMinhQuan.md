@@ -26,8 +26,8 @@
 
 ## Bằng chứng
 
-- `qc/review_log.csv` — 10 dòng ghi nhận vấn đề và trạng thái, reviewer là người kiểm chéo (Dương Mạnh Huy với phần của tôi).
-- `reports/after/summary.json` — `n_error: 0`, `n_poses: 10`; các cờ `R_PENDING` còn lại là `can_review is set` cho box trẻ đã xác nhận đúng: `d22_wb04.jpg` (`92258c17549c4aac-b2`), `d22_wb08.jpg` (`845c2db7baf30990-b3`), `d22_wb13.jpg` (`b3c031e8f6ed0651-b3`), `d22_wb15.jpg` (`1d68e48fb28ae4c4-b2`).
-- `reports/before/` và `reports/compare/` — trước/sau khi sửa theo phân xử.
+- `qc/review_log.csv` — 12 dòng ghi nhận vấn đề và trạng thái, reviewer là người kiểm chéo (Dương Mạnh Huy với phần của tôi).
+- `reports/after/summary.json` — `n_error: 0`, `n_poses: 10`; các cờ `R_PENDING` còn lại là `can_review is set` cho box trẻ đã xác nhận đúng: `d22_wb04.jpg` (`92258c17549c4aac-b2`), `d22_wb08.jpg` (`845c2db7baf30990-b3`), `d22_wb13.jpg` (`b3c031e8f6ed0651-b3`), `d22_wb15.jpg` (`1d68e48fb28ae4c4-b2`), `d22_wb17.jpg` (`6ff1d6acf6ed5832-b2`), `d22_wb18.jpg` (`7056a4b8651142f5-b1`), `d22_wb20.jpg` (`899305b791615060-b1`).
+- `reports/before/` và `reports/compare/` — trước/sau khi sửa theo phân xử. Thư mục `reports/` không đưa lên fork; chạy lại bằng lệnh trong `group_report.md`.
 - `exports/after/pose.xml` — bản pose sau sửa (Mốc C5, commit `dff9d09`).
 - `exports/before/pose.xml` — bản pose lần đầu (Mốc C3, commit `951e224`).
